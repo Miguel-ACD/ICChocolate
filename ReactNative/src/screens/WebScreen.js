@@ -6,7 +6,8 @@ import {
 import { WebView } from 'react-native-webview';
 import { useFocusEffect } from '@react-navigation/native';
 
-const WEB_URL = 'http://192.168.18.126:8003/';
+//const WEB_URL = 'http://192.168.18.126:8003/';
+const WEB_URL = 'https://icchocolate.lat/';
 
 export default function WebScreen() {
   const webViewRef = useRef(null);

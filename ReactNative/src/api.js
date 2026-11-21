@@ -6,8 +6,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 // Ejemplo: si tu PC tiene IP 192.168.18.244 y Docker expone el puerto
 // 8003 en esa IP, entonces usa 'http://192.168.18.244:8003/api/mobile'
 // ====================================================================
-const API_BASE = 'http://192.168.18.126:8003/api/mobile';
-
+//const API_BASE = 'http://192.168.18.126:8003/api/mobile';
+const API_BASE = 'https://icchocolate.lat/api/mobile';
 const api = axios.create({ baseURL: API_BASE, timeout: 30000 });
 
 export { api };

@@ -14,19 +14,31 @@
         "CAMERA",
         "ACCESS_FINE_LOCATION",
         "ACCESS_COARSE_LOCATION",
-        "VIBRATE"
+        "VIBRATE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ]
     },
     "plugins": [
       [
         "expo-camera",
-        { "cameraPermission": "Permitir acceso a la cámara para capturar fotos de documentos." }
+        {
+          "cameraPermission": "Permitir acceso a la cámara para capturar fotos de documentos."
+        }
       ],
       [
         "expo-location",
-        { "locationWhenInUsePermission": "Permitir acceso a la ubicación para registrar dónde se capturó el documento." }
+        {
+          "locationWhenInUsePermission": "Permitir acceso a la ubicación para registrar dónde se capturó el documento."
+        }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2fafba87-8362-4b0e-8c16-b1f97d79fab5"
+      }
+    }
   }
 }
-
